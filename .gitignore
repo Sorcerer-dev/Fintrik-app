@@ -1,0 +1,60 @@
+# ===========================
+# NEXT.JS / WEB
+# ===========================
+.next/
+out/
+build/
+dist/
+
+# ===========================
+# NODE MODULES
+# ===========================
+node_modules/
+
+# ===========================
+# ENVIRONMENT VARIABLES (NEVER commit these)
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===========================
+# PACKAGE MANAGER LOGS
+# ===========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ===========================
+# OS / EDITOR
+# ===========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===========================
+# MOBILE (Expo / React Native)
+# ===========================
+mobile/.expo/
+mobile/android/
+mobile/ios/
+mobile/.gradle/
+*.keystore
+!debug.keystore
+
+# ===========================
+# MISC
+# ===========================
+.vercel
+*.tsbuildinfo
+next-env.d.ts
